@@ -13,13 +13,17 @@ I am an aspiring Medical Physicist, current software engineer, and hobbyist vide
 ### My Stack
 I pride myself in creating cross-platform, full-stack applications. I am versed in several programming languages and architectures, with my favorite full-stack being the following:
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,deno,sqlite,nginx,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=svelte,node,sqlite,nginx,docker)](https://skillicons.dev)
 
-- **[Flutter](https://flutter.dev)** My framework of choice for creating GUIs that can be compiled for windows, macOS, linux, web, android and IOS. Note: If I am creating a pure web app, I prefer to use vanilla HTML, Javascript, and CSS because I find flutter to be slow to load when compiled for web.
-- **[Deno](https://deno.com/)** When creating a REST API, I go straight to Deno. Deno has (almost) everything I value for an https server: easy to set up, cross-platform, simple. It's not too performant compared to Rust or Go, but it's just so easy, quick, and reliable.
+- **[Svelte](https://svelte.dev/)** I like svelte because it allows take in raw typescript, html, and css, but lets you organize it so much better. I find that when using ai tools to code my frontends, when I use svelte I can still understand and edit the code myself.
+- **[Node](https://nodejs.org/en)** Unfortunately, all the fun backend javascript frameworks like bun and deno are being bought out by companies and quietly put to sleep. I don't think node is going anywhere though. Gets the job done, and is a reliable tool as long as you don't use any compromised npm dependencies.
 - **[SQLite](https://www.sqlite.org/)** I use SQLite for embedded and server databases. SQLite is handy because it's flexible and lightweight. I like including it in my server's dockerfile, so I don't have to spin up a separate service for something like postgres or redis.
 - **[NGINX](https://nginx.org/)** NGINX is my bouncer whenever I create a server for production. I like it because it's easy to set up https support using certbot, and it adds some security features I don't have to think about.
 - **[Docker](https://www.docker.com/)** I wrap up almost all projects in dockerfiles. This ensures predictible builds on any machine, and easy deployment to any context. Docker caters perfectly to my priority of creating cross-platform robust software.
+
+
+**Services**
+- **[Webdock (Click me!)](https://app.webdock.io/en/pricing?ReferralCode=WDREFBOSZ)** I love webdock for spinning up raw virtual private servers... all my apps currently in production, like [baconwatch](https://baconwatch.com), are running for under $3 a month. Click link for a discount!
 
 
 <!--
