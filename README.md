@@ -15,7 +15,7 @@ I pride myself in creating cross-platform, full-stack applications. I am versed 
 
 [![My Skills](https://skillicons.dev/icons?i=svelte,nodejs,sqlite,nginx,docker)](https://skillicons.dev)
 
-- **[Svelte](https://svelte.dev/)** I like svelte because it allows take in raw typescript, html, and css, but lets you organize it so much better. I find that when using ai tools to code my frontends, when I use svelte I can still understand and edit the code myself.
+- **[Svelte](https://svelte.dev/)** I like svelte because it compiles familiar languages like typescript, html, and css, but lets you organize it so much better than doing it yourself from scratch. I find that when using AI tools to code my frontends, when I use svelte I can still understand and edit the code myself.
 - **[Node](https://nodejs.org/en)** Unfortunately, all the fun backend javascript frameworks like bun and deno are being bought out by companies and quietly put to sleep. I don't think node is going anywhere though. Gets the job done, and is a reliable tool as long as you don't use any compromised npm dependencies.
 - **[SQLite](https://www.sqlite.org/)** I use SQLite for embedded and server databases. SQLite is handy because it's flexible and lightweight. I like including it in my server's dockerfile, so I don't have to spin up a separate service for something like postgres or redis.
 - **[NGINX](https://nginx.org/)** NGINX is my bouncer whenever I create a server for production. I like it because it's easy to set up https support using certbot, and it adds some security features I don't have to think about.
