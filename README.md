@@ -23,7 +23,7 @@ I pride myself in creating cross-platform, full-stack applications. I am versed 
 
 
 **Services**
-- **[Webdock (Click me!)](https://app.webdock.io/en/pricing?ReferralCode=WDREFBOSZ)** I love webdock for spinning up raw virtual private servers... all my apps currently in production, like [baconwatch](https://baconwatch.com), are running for under $3 a month. Click link for a discount!
+- **[Webdock (Click me!)](https://app.webdock.io/en/pricing?ReferralCode=WDREFBOSZ)** I love webdock for spinning up raw virtual private servers... all my apps currently in production, like [baconwatch](https://baconwatch.com), are each running for $2.15 a month. Click link for a discount!
 
 
 <!--
