@@ -13,7 +13,7 @@ I am an aspiring Medical Physicist, current software engineer, and hobbyist vide
 ### My Stack
 I pride myself in creating cross-platform, full-stack applications. I am versed in several programming languages and architectures, with my favorite full-stack being the following:
 
-[![My Skills](https://skillicons.dev/icons?i=svelte,node,sqlite,nginx,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=svelte,nodejs,sqlite,nginx,docker)](https://skillicons.dev)
 
 - **[Svelte](https://svelte.dev/)** I like svelte because it allows take in raw typescript, html, and css, but lets you organize it so much better. I find that when using ai tools to code my frontends, when I use svelte I can still understand and edit the code myself.
 - **[Node](https://nodejs.org/en)** Unfortunately, all the fun backend javascript frameworks like bun and deno are being bought out by companies and quietly put to sleep. I don't think node is going anywhere though. Gets the job done, and is a reliable tool as long as you don't use any compromised npm dependencies.
